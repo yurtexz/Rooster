@@ -1,0 +1,13 @@
+C:\Users\jlara\OneDrive\Desktop\Rooster\target\x86_64-pc-windows-msvc\debug\build\rooster/afead2d53e478d16\out\rooster.d: src\main.rs src\cli.rs src\sandbox\mod.rs src\sandbox\isolation.rs src\sandbox\job.rs src\storage\mod.rs
+
+C:\Users\jlara\OneDrive\Desktop\Rooster\target\x86_64-pc-windows-msvc\debug\build\rooster/afead2d53e478d16\out\rooster.exe: src\main.rs src\cli.rs src\sandbox\mod.rs src\sandbox\isolation.rs src\sandbox\job.rs src\storage\mod.rs
+
+src\main.rs:
+src\cli.rs:
+src\sandbox\mod.rs:
+src\sandbox\isolation.rs:
+src\sandbox\job.rs:
+src\storage\mod.rs:
+
+# env-dep:CARGO_PKG_DESCRIPTION=Motor de contenedores ligero y 100% nativo para Windows usando Job Objects y AppContainer
+# env-dep:CARGO_PKG_VERSION=0.1.0

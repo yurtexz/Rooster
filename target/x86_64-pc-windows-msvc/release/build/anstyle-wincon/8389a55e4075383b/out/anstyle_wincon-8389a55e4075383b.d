@@ -1,0 +1,10 @@
+C:\Users\jlara\OneDrive\Desktop\Rooster\target\x86_64-pc-windows-msvc\release\build\anstyle-wincon/8389a55e4075383b\out\anstyle_wincon-8389a55e4075383b.d: C:\Users\jlara\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\anstyle-wincon-3.0.12\src\lib.rs C:\Users\jlara\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\anstyle-wincon-3.0.12\src\ansi.rs C:\Users\jlara\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\anstyle-wincon-3.0.12\src\stream.rs C:\Users\jlara\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\anstyle-wincon-3.0.12\src\windows.rs
+
+C:\Users\jlara\OneDrive\Desktop\Rooster\target\x86_64-pc-windows-msvc\release\build\anstyle-wincon/8389a55e4075383b\out\libanstyle_wincon-8389a55e4075383b.rlib: C:\Users\jlara\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\anstyle-wincon-3.0.12\src\lib.rs C:\Users\jlara\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\anstyle-wincon-3.0.12\src\ansi.rs C:\Users\jlara\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\anstyle-wincon-3.0.12\src\stream.rs C:\Users\jlara\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\anstyle-wincon-3.0.12\src\windows.rs
+
+C:\Users\jlara\OneDrive\Desktop\Rooster\target\x86_64-pc-windows-msvc\release\build\anstyle-wincon/8389a55e4075383b\out\libanstyle_wincon-8389a55e4075383b.rmeta: C:\Users\jlara\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\anstyle-wincon-3.0.12\src\lib.rs C:\Users\jlara\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\anstyle-wincon-3.0.12\src\ansi.rs C:\Users\jlara\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\anstyle-wincon-3.0.12\src\stream.rs C:\Users\jlara\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\anstyle-wincon-3.0.12\src\windows.rs
+
+C:\Users\jlara\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\anstyle-wincon-3.0.12\src\lib.rs:
+C:\Users\jlara\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\anstyle-wincon-3.0.12\src\ansi.rs:
+C:\Users\jlara\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\anstyle-wincon-3.0.12\src\stream.rs:
+C:\Users\jlara\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\anstyle-wincon-3.0.12\src\windows.rs:

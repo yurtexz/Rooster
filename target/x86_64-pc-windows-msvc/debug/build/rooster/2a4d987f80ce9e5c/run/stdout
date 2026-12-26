@@ -1,0 +1,4 @@
+cargo:rerun-if-changed=app.manifest
+cargo:rustc-link-arg-bins=/MANIFEST:EMBED
+cargo:rustc-link-arg-bins=/MANIFESTUAC:NO
+cargo:rustc-link-arg-bins=/MANIFESTINPUT:C:\Users\jlara\OneDrive\Desktop\Rooster\app.manifest

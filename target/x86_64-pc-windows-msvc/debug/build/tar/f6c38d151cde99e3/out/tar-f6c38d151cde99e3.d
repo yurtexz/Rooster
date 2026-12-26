@@ -1,0 +1,12 @@
+C:\Users\jlara\OneDrive\Desktop\Rooster\target\x86_64-pc-windows-msvc\debug\build\tar/f6c38d151cde99e3\out\tar-f6c38d151cde99e3.d: C:\Users\jlara\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\tar-0.4.47\src\lib.rs C:\Users\jlara\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\tar-0.4.47\src\archive.rs C:\Users\jlara\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\tar-0.4.47\src\builder.rs C:\Users\jlara\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\tar-0.4.47\src\entry.rs C:\Users\jlara\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\tar-0.4.47\src\entry_type.rs C:\Users\jlara\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\tar-0.4.47\src\error.rs C:\Users\jlara\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\tar-0.4.47\src\header.rs C:\Users\jlara\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\tar-0.4.47\src\pax.rs
+
+C:\Users\jlara\OneDrive\Desktop\Rooster\target\x86_64-pc-windows-msvc\debug\build\tar/f6c38d151cde99e3\out\libtar-f6c38d151cde99e3.rmeta: C:\Users\jlara\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\tar-0.4.47\src\lib.rs C:\Users\jlara\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\tar-0.4.47\src\archive.rs C:\Users\jlara\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\tar-0.4.47\src\builder.rs C:\Users\jlara\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\tar-0.4.47\src\entry.rs C:\Users\jlara\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\tar-0.4.47\src\entry_type.rs C:\Users\jlara\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\tar-0.4.47\src\error.rs C:\Users\jlara\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\tar-0.4.47\src\header.rs C:\Users\jlara\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\tar-0.4.47\src\pax.rs
+
+C:\Users\jlara\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\tar-0.4.47\src\lib.rs:
+C:\Users\jlara\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\tar-0.4.47\src\archive.rs:
+C:\Users\jlara\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\tar-0.4.47\src\builder.rs:
+C:\Users\jlara\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\tar-0.4.47\src\entry.rs:
+C:\Users\jlara\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\tar-0.4.47\src\entry_type.rs:
+C:\Users\jlara\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\tar-0.4.47\src\error.rs:
+C:\Users\jlara\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\tar-0.4.47\src\header.rs:
+C:\Users\jlara\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\tar-0.4.47\src\pax.rs:

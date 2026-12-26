@@ -1,0 +1,9 @@
+C:\Users\jlara\OneDrive\Desktop\Rooster\target\x86_64-pc-windows-msvc\debug\build\anstyle-parse/787aba6de99d124d\out\anstyle_parse-787aba6de99d124d.d: C:\Users\jlara\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\anstyle-parse-1.0.1\src\lib.rs C:\Users\jlara\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\anstyle-parse-1.0.1\src\params.rs C:\Users\jlara\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\anstyle-parse-1.0.1\src\state\mod.rs C:\Users\jlara\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\anstyle-parse-1.0.1\src\state\definitions.rs C:\Users\jlara\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\anstyle-parse-1.0.1\src\state\table.rs
+
+C:\Users\jlara\OneDrive\Desktop\Rooster\target\x86_64-pc-windows-msvc\debug\build\anstyle-parse/787aba6de99d124d\out\libanstyle_parse-787aba6de99d124d.rmeta: C:\Users\jlara\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\anstyle-parse-1.0.1\src\lib.rs C:\Users\jlara\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\anstyle-parse-1.0.1\src\params.rs C:\Users\jlara\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\anstyle-parse-1.0.1\src\state\mod.rs C:\Users\jlara\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\anstyle-parse-1.0.1\src\state\definitions.rs C:\Users\jlara\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\anstyle-parse-1.0.1\src\state\table.rs
+
+C:\Users\jlara\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\anstyle-parse-1.0.1\src\lib.rs:
+C:\Users\jlara\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\anstyle-parse-1.0.1\src\params.rs:
+C:\Users\jlara\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\anstyle-parse-1.0.1\src\state\mod.rs:
+C:\Users\jlara\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\anstyle-parse-1.0.1\src\state\definitions.rs:
+C:\Users\jlara\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\anstyle-parse-1.0.1\src\state\table.rs:

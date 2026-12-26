@@ -1,0 +1,11 @@
+C:\Users\jlara\OneDrive\Desktop\Rooster\target\x86_64-pc-windows-msvc\release\build\ipnet/a54a92eb7ba72eaa\out\ipnet-a54a92eb7ba72eaa.d: C:\Users\jlara\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\ipnet-2.12.3\src\lib.rs C:\Users\jlara\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\ipnet-2.12.3\src\ipext.rs C:\Users\jlara\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\ipnet-2.12.3\src\ipnet.rs C:\Users\jlara\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\ipnet-2.12.3\src\mask.rs C:\Users\jlara\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\ipnet-2.12.3\src\parser.rs
+
+C:\Users\jlara\OneDrive\Desktop\Rooster\target\x86_64-pc-windows-msvc\release\build\ipnet/a54a92eb7ba72eaa\out\libipnet-a54a92eb7ba72eaa.rlib: C:\Users\jlara\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\ipnet-2.12.3\src\lib.rs C:\Users\jlara\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\ipnet-2.12.3\src\ipext.rs C:\Users\jlara\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\ipnet-2.12.3\src\ipnet.rs C:\Users\jlara\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\ipnet-2.12.3\src\mask.rs C:\Users\jlara\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\ipnet-2.12.3\src\parser.rs
+
+C:\Users\jlara\OneDrive\Desktop\Rooster\target\x86_64-pc-windows-msvc\release\build\ipnet/a54a92eb7ba72eaa\out\libipnet-a54a92eb7ba72eaa.rmeta: C:\Users\jlara\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\ipnet-2.12.3\src\lib.rs C:\Users\jlara\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\ipnet-2.12.3\src\ipext.rs C:\Users\jlara\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\ipnet-2.12.3\src\ipnet.rs C:\Users\jlara\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\ipnet-2.12.3\src\mask.rs C:\Users\jlara\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\ipnet-2.12.3\src\parser.rs
+
+C:\Users\jlara\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\ipnet-2.12.3\src\lib.rs:
+C:\Users\jlara\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\ipnet-2.12.3\src\ipext.rs:
+C:\Users\jlara\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\ipnet-2.12.3\src\ipnet.rs:
+C:\Users\jlara\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\ipnet-2.12.3\src\mask.rs:
+C:\Users\jlara\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\ipnet-2.12.3\src\parser.rs:
